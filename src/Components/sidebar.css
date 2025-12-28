@@ -1,0 +1,42 @@
+  .sidebar_row {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in;
+}
+
+.sidebar_row:hover {
+  background-color: #e4e6eb;
+  border-radius: 10px;
+}
+
+.sidebar_row img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.sidebar_row .icon {
+  font-size: 28px;
+  color: #2e81f4;
+  margin-right: 15px;
+}
+
+.sidebar_row h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ✅ Responsive: Hide text in small screens */
+@media (max-width: 768px) {
+  .sidebar_row h4 {
+    display: none;
+  }
+  .sidebar_row {
+    justify-content: center;
+    padding: 12px;
+  }
+} 
